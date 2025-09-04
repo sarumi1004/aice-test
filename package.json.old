@@ -1,0 +1,13 @@
+{
+  "name": "cursor-root",
+  "version": "1.0.0",
+  "description": "Cursor root runner",
+  "type": "module",
+  "scripts": {
+    "build": "cd cursor-talk-to-figma-mcp-main && bun run build",
+    "socket": "bunx concurrently -k -n BRIDGE,MCP \"bun run src/socket.ts --prefix cursor-talk-to-figma-mcp-main\" \"bun run dist/server.js --prefix cursor-talk-to-figma-mcp-main\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}

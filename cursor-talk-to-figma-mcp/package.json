@@ -1,0 +1,20 @@
+{
+  "name": "cursor-talk-to-figma-mcp",
+  "version": "1.0.0",
+  "description": "Cursor + Figma MCP Integration",
+  "type": "module",
+  "scripts": {
+    "build": "tsup",
+    "socket": "powershell -NoLogo -NoProfile -ExecutionPolicy Bypass -File ./scripts/start.ps1"
+  },
+  "devDependencies": {
+    "tsup": "^8.4.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.13.1",
+    "uuid": "latest",
+    "ws": "latest",
+    "zod": "3.22.4"
+  }
+}

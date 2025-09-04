@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AICE - AI Campus</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700&family=Spoqa+Han+Sans+Neo:wght@400;500;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+              <div class="header-container">
+          <div class="logo-section">
+            <a href="#" class="logo" id="logoLink">AICE</a>
+            <nav class="main-nav">
+              <a href="#" class="nav-link active">AICE 소개</a>
+              <a href="#" class="nav-link">AICE 시험</a>
+              <a href="#" class="nav-link">AICE 교육</a>
+              <a href="#" class="nav-link">AICE 소식</a>
+              <a href="#" class="nav-link">마이페이지</a>
+            </nav>
+          </div>
+          <div class="header-actions">
+            <span class="campus-link">AI Campus</span>
+            <span class="inquiry-link">단체도입문의</span>
+            <div class="header-icons">
+              <div class="icon-bell"></div>
+              <div class="icon-user"></div>
+              <div class="icon-menu">
+                <span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+    </header>
+
+    <!-- 풀페이지 메뉴 오버레이 -->
+    <div class="fullscreen-menu" id="fullscreenMenu">
+      <div class="fullscreen-menu-header">
+        <div class="fullscreen-close-btn" id="fullscreenCloseBtn">
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+      <div class="fullscreen-menu-content">
+        <nav class="fullscreen-nav">
+          <a href="#" class="fullscreen-nav-link">AICE 소개</a>
+          <a href="#" class="fullscreen-nav-link">AICE 시험</a>
+          <a href="#" class="fullscreen-nav-link">AICE 교육</a>
+          <a href="#" class="fullscreen-nav-link">AICE 소식</a>
+          <a href="#" class="fullscreen-nav-link">마이페이지</a>
+        </nav>
+        <div class="fullscreen-menu-footer">
+          <div class="fullscreen-links">
+            <a href="#" class="fullscreen-link">AI Campus</a>
+            <a href="#" class="fullscreen-link">단체도입문의</a>
+          </div>
+          <div class="fullscreen-icons">
+            <div class="icon-bell"></div>
+            <div class="icon-user"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <section class="hero-section">
+        <div class="hero-container">
+          <!-- Main Content Area -->
+          <div class="hero-main-content">
+            <!-- Banner Section with Dynamic Background -->
+            <div class="banner-section">
+              <!-- Small Circle Indicators for 1200px -->
+              <div class="banner-indicators">
+                <div class="indicator-dot active" data-slide="1"></div>
+                <div class="indicator-dot" data-slide="2"></div>
+                <div class="indicator-dot" data-slide="3"></div>
+              </div>
+              <div class="banner-container">
+                <!-- 배너 1 -->
+                <div class="banner-slide active" data-slide="1" data-bg-color="#0176F7">
+                  <div class="main-image">
+                    <div class="banner-content">
+                      <div class="content-badge">Basic</div>
+                      <h2>국가공인 "AICE Associate" </br>실전 완성 과정 </h2>
+                      <p>나를 위한 투자, AICE Associate로 시작해보세요.</p>
+                      <div class="cta-button">
+                        <span>신청하러 바로가기</span>
+                        <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
+                          <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                      </div>
+                    </div>
+                    <div class="banner-image">
+                      <img src="images/banner01.png" alt="AICE Basic 시험 배너" style="max-width: 100%; max-height: 100%; object-fit: contain" />
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 배너 2 -->
+                <div class="banner-slide" data-slide="2" data-bg-color="#2e7d32">
+                  <div class="main-image">
+                    <div class="banner-content">
+                      <div class="content-badge">Education</div>
+                      <h2>AICE 교육 과정</h2>
+                      <p>체계적인 AI 학습으로 실무 역량 향상</p>
+                      <div class="cta-button">
+                        <span>교육 과정 보기</span>
+                        <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
+                          <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                      </div>
+                    </div>
+                    <div class="banner-image">
+                      <img src="images/banner01.png" alt="AICE 교육 과정 배너" style="max-width: 100%; max-height: 100%; object-fit: contain" />
+                    </div>
+                  </div>
+                </div>
+
+                <!-- 배너 3 -->
+                <div class="banner-slide" data-slide="3" data-bg-color="#d32f2f">
+                  <div class="main-image">
+                    <div class="banner-content">
+                      <div class="content-badge">Platform</div>
+                      <h2>AI Campus</h2>
+                      <p>AI 전문가를 위한 온라인 학습 플랫폼</p>
+                      <div class="cta-button">
+                        <span>Campus 입장하기</span>
+                        <svg width="18" height="18" viewBox="0 0 20 20" fill="none">
+                          <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                      </div>
+                    </div>
+                    <div class="banner-image">
+                      <img src="images/banner01.png" alt="AI Campus 배너" style="max-width: 100%; max-height: 100%; object-fit: contain" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Pagination -->
+              <div class="content-pagination">
+                <div class="pagination-group-extra">
+                  <div class="pagination-extra"></div>
+                  <div class="extra-box">
+                    <svg viewBox="0 0 62 50" xmlns="http://www.w3.org/2000/svg">
+                      <g transform="translate(-0.368164,-0.242188)">
+                        <path d="M37.1094 26.3408L37.1168 24.5297C37.166 12.5523 46.0385 2.44477 57.9085 0.843718L62.3682 0.242188H31.416H0.368164V50.2422H13.1096C26.3259 50.2422 37.055 39.5571 37.1094 26.3408Z" fill="#0176F7"/>
+                      </g>
+                    </svg>
+                  </div>
+                </div>
+                <div class="pagination-group">
+                  <div class="pagination-info">
+                    <span class="current-page">01</span>
+                    <span class="separator">/</span>
+                    <span class="total-pages">03</span>
+                  </div>
+                  <div class="progress-bar">
+                    <div class="progress-track"></div>
+                    <div class="progress-fill"></div>
+                  </div>
+                  <div class="navigation-dots">
+                    <button class="nav-dot prev-btn" title="이전 페이지">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                        <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </button>
+                    <button class="nav-dot pause-btn" title="일시정지">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                        <path d="M6 4H10V20H6V4ZM14 4H18V20H14V4Z" fill="currentColor" />
+                      </svg>
+                    </button>
+                    <button class="nav-dot next-btn" title="다음 페이지">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                        <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Sidebar -->
+          <div class="hero-sidebar">
+            <!-- Login Card -->
+            <div class="login-card">
+              <div class="login-header">
+                <h3>
+                  간편<br class="break-mobile" />
+                  로그인
+                </h3>
+                <button class="signup-link">
+                  회원가입
+                  <svg width="15" height="15" viewBox="0 0 15 15" fill="none">
+                    <path d="M5 3L9 7.5L5 12" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+              </div>
+
+              <div class="social-login">
+                <button class="social-btn kakao">
+                  <div class="social-icon kakao-icon"></div>
+                  <span
+                    >카카오<br class="break-mobile" />
+                    로그인</span
+                  >
+                </button>
+                <button class="social-btn google">
+                  <div class="social-icon google-icon"></div>
+                  <span
+                    >구글<br class="break-mobile" />
+                    로그인</span
+                  >
+                </button>
+                <button class="social-btn naver">
+                  <div class="social-icon naver-icon"></div>
+                  <span
+                    >네이버<br class="break-mobile" />
+                    로그인</span
+                  >
+                </button>
+              </div>
+
+              <button class="email-login-btn">이메일 로그인하기</button>
+            </div>
+
+            <!-- Event Banner -->
+            <div class="event-banner">
+              <p>이벤트 배너</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick Services -->
+      <section class="quick-services">
+        <div class="container">
+          <h2 class="section-title">자주 찾는 서비스</h2>
+                      <div class="services-grid">
+              <div class="service-card">
+                <div class="service-icon exam-schedule"></div>
+                <h3>시험 일정</h3>
+              </div>
+            <div class="service-card">
+              <div class="service-icon exam-apply"></div>
+              <h3>시험 신청</h3>
+            </div>
+            <div class="service-card">
+              <div class="service-icon guide"></div>
+              <h3>수험자 가이드</h3>
+            </div>
+            <div class="service-card">
+              <div class="service-icon exam-take"></div>
+              <h3>시험 응시</h3>
+            </div>
+            <div class="service-card">
+              <div class="service-icon result"></div>
+              <h3>결과 확인</h3>
+            </div>
+            <div class="service-card">
+              <div class="service-icon certificate"></div>
+              <h3>자격증 발급</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Exam Schedule -->
+      <section class="exam-schedule-section">
+        <div class="container">
+          <div class="schedule-header">
+            <h2 class="section-title">정기시험 일정</h2>
+          </div>
+
+          <div class="schedule-content-container">
+            <!-- Calendar Section -->
+            <div class="calendar-container">
+              <div class="calendar-header">
+                <div class="month-year">
+                  <span class="year">2025년</span>
+                  <span class="month">8월</span>
+                </div>
+                <div class="calendar-nav">
+                  <button class="nav-btn prev">‹</button>
+                  <button class="nav-btn next">›</button>
+                </div>
+              </div>
+
+              <div class="calendar">
+                <div class="calendar-weekdays">
+                  <div class="weekday sunday">Sun</div>
+                  <div class="weekday">Mon</div>
+                  <div class="weekday">Tue</div>
+                  <div class="weekday">Wed</div>
+                  <div class="weekday">Thu</div>
+                  <div class="weekday">Fri</div>
+                  <div class="weekday saturday">Sat</div>
+                </div>
+
+                <div class="calendar-days">
+                  <!-- Previous month days -->
+                  <div class="calendar-day prev-month">27</div>
+                  <div class="calendar-day prev-month">28</div>
+                  <div class="calendar-day prev-month">29</div>
+                  <div class="calendar-day prev-month">30</div>
+                  <div class="calendar-day prev-month">31</div>
+
+                  <!-- Current month days -->
+                  <div class="calendar-day exam-day" data-date="1">
+                    <span class="day-number">1</span>
+                    <span class="status-badge reception">접수</span>
+                    <div class="day-indicators">
+                      <span class="indicator green"></span>
+                      <span class="indicator blue"></span>
+                    </div>
+                  </div>
+                  <div class="calendar-day exam-day" data-date="2">
+                    <span class="day-number">2</span>
+                    <div class="day-indicators">
+                      <span class="indicator green"></span>
+                      <span class="indicator blue"></span>
+                    </div>
+                  </div>
+
+                  <!-- Regular days -->
+                  <div class="calendar-day sunday" data-date="3">
+                    <span class="day-number">3</span>
+                    <div class="day-indicators">
+                      <span class="indicator green"></span>
+                      <span class="indicator blue"></span>
+                    </div>
+                  </div>
+                  <div class="calendar-day" data-date="4">
+                    <span class="day-number">4</span>
+                    <div class="day-indicators">
+                      <span class="indicator green"></span>
+                      <span class="indicator blue"></span>
+                    </div>
+                  </div>
+                  <div class="calendar-day" data-date="5">
+                    <span class="day-number">5</span>
+                    <div class="day-indicators">
+                      <span class="indicator green"></span>
+                      <span class="indicator blue"></span>
+                    </div>
+                  </div>
+                  <div class="calendar-day" data-date="6">
+                    <span class="day-number">6</span>
+                    <div class="day-indicators">
+                      <span class="indicator green"></span>
+                      <span class="indicator blue"></span>
+                    </div>
+                  </div>
+                  <div class="calendar-day" data-date="7">
+                    <span class="day-number">7</span>
+                    <div class="day-indicators">
+                      <span class="indicator green"></span>
+                      <span class="indicator blue"></span>
+                    </div>
+                  </div>
+                  <div class="calendar-day" data-date="8">
+                    <span class="day-number">8</span>
+                    <div class="day-indicators">
+                      <span class="indicator green"></span>
+                      <span class="indicator blue"></span>
+                    </div>
+                  </div>
+                  <div class="calendar-day saturday" data-date="9">
+                    <span class="day-number">9</span>
+                    <div class="day-indicators">
+                      <span class="indicator green"></span>
+                      <span class="indicator blue"></span>
+                    </div>
+                  </div>
+
+                  <!-- Week 2 -->
+                  <div class="calendar-day sunday" data-date="10">
+                    <span class="day-number">10</span>
+                    <div class="day-indicators">
+                      <span class="indicator green"></span>
+                      <span class="indicator blue"></span>
+                    </div>
+                  </div>
+                  <div class="calendar-day" data-date="11">
+                    <span class="day-number">11</span>
+                    <div class="day-indicators">
+                      <span class="indicator green"></span>
+                      <span class="indicator blue"></span>
+                    </div>
+                  </div>
+                  <div class="calendar-day" data-date="12">
+                    <span class="day-number">12</span>
+                    <div class="day-indicators">
+                      <span class="indicator green"></span>
+                      <span class="indicator blue"></span>
+                    </div>
+                  </div>
+                  <div class="calendar-day" data-date="13">
+                    <span class="day-number">13</span>
+                    <div class="day-indicators">
+                      <span class="indicator green"></span>
+                      <span class="indicator blue"></span>
+                    </div>
+                  </div>
+                  <div class="calendar-day" data-date="14">
+                    <span class="day-number">14</span>
+                    <div class="day-indicators">
+                      <span class="indicator green"></span>
+                      <span class="indicator blue"></span>
+                    </div>
+                  </div>
+                  <div class="calendar-day" data-date="15">
+                    <span class="day-number">15</span>
+                    <div class="day-indicators">
+                      <span class="indicator green"></span>
+                      <span class="indicator blue"></span>
+                    </div>
+                  </div>
+                  <div class="calendar-day deadline" data-date="16">
+                    <span class="day-number">16</span>
+                    <div class="day-indicators">
+                      <span class="indicator green"></span>
+                      <span class="indicator blue"></span>
+                    </div>
+                  </div>
+
+                  <!-- Week 3 -->
+                  <div class="calendar-day sunday" data-date="17">
+                    <span class="day-number">17</span>
+                  </div>
+                  <div class="calendar-day" data-date="18">
+                    <span class="day-number">18</span>
+                  </div>
+                  <div class="calendar-day" data-date="19">
+                    <span class="day-number">19</span>
+                  </div>
+                  <div class="calendar-day" data-date="20">
+                    <span class="day-number">20</span>
+                  </div>
+                  <div class="calendar-day" data-date="21">
+                    <span class="day-number">21</span>
+                  </div>
+                  <div class="calendar-day exam-day" data-date="22">
+                    <span class="day-number">22</span>
+                    <span class="status-badge exam">시험</span>
+                    <div class="day-indicators">
+                      <span class="indicator green"></span>
+                      <span class="indicator blue"></span>
+                    </div>
+                  </div>
+                  <div class="calendar-day exam-day" data-date="23">
+                    <span class="day-number">23</span>
+                    <span class="status-badge exam">시험</span>
+                    <div class="day-indicators">
+                      <span class="indicator green"></span>
+                      <span class="indicator blue"></span>
+                    </div>
+                  </div>
+
+                  <!-- Week 4 -->
+                  <div class="calendar-day sunday" data-date="24">
+                    <span class="day-number">24</span>
+                  </div>
+                  <div class="calendar-day" data-date="25">
+                    <span class="day-number">25</span>
+                  </div>
+                  <div class="calendar-day" data-date="26">
+                    <span class="day-number">26</span>
+                  </div>
+                  <div class="calendar-day" data-date="27">
+                    <span class="day-number">27</span>
+                  </div>
+                  <div class="calendar-day" data-date="28">
+                    <span class="day-number">28</span>
+                  </div>
+                  <div class="calendar-day" data-date="29">
+                    <span class="day-number">29</span>
+                  </div>
+                  <div class="calendar-day saturday" data-date="30">
+                    <span class="day-number">30</span>
+                  </div>
+
+                  <!-- Week 5 -->
+                  <div class="calendar-day sunday" data-date="31">
+                    <span class="day-number">31</span>
+                  </div>
+
+                  <!-- Next month days -->
+                  <div class="calendar-day next-month">1</div>
+                  <div class="calendar-day next-month">2</div>
+                  <div class="calendar-day next-month">3</div>
+                  <div class="calendar-day next-month">4</div>
+                  <div class="calendar-day next-month">5</div>
+                  <div class="calendar-day next-month">6</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Side Exam Info Panel (Frame 1707485925) -->
+            <div class="exam-info-panel">
+              <!-- Tab Navigation -->
+              <div class="exam-tabs">
+                <button class="exam-tab active">
+                  <span class="tab-text">접수</span>
+                </button>
+                <button class="exam-tab">
+                  <span class="tab-text">시험</span>
+                </button>
+                <button class="exam-tab">
+                  <span class="tab-text">결과</span>
+                </button>
+              </div>
+
+              <!-- Exam Cards List -->
+              <div class="exam-cards-list">
+                <!-- Exam Card 1 -->
+                <div class="exam-info-card">
+                  <div class="exam-card-with-certificate">
+                    <div class="exam-certificate">
+                      <div class="certificate-image">
+                        <span>AICE</span>
+                        <span>인증서</span>
+                      </div>
+                    </div>
+
+                    <div class="exam-details-section">
+                      <h3 class="exam-location">서울 동대문구 시험장 / PC 미제공</h3>
+
+                      <div class="exam-schedule">
+                        <div class="schedule-item">
+                          <span class="schedule-label">접수기간</span>
+                          <span class="schedule-value">2025. 7. 21 ~ 2025. 8. 16</span>
+                        </div>
+                        <div class="schedule-item">
+                          <span class="schedule-label">시험일자</span>
+                          <span class="schedule-value">2025. 8. 23 14:00 ~ 15:00</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="exam-panel-actions">
+                      <button class="panel-action-btn secondary">고시장</button>
+                      <button class="panel-action-btn primary">접수</button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Exam Card 2 -->
+                <div class="exam-info-card">
+                  <div class="exam-card-with-certificate">
+                    <div class="exam-certificate">
+                      <div class="certificate-image">
+                        <span>AICE</span>
+                        <span>인증서</span>
+                      </div>
+                    </div>
+
+                    <div class="exam-details-section">
+                      <h3 class="exam-location">부산 해운대구 시험장 / PC 제공</h3>
+
+                      <div class="exam-schedule">
+                        <div class="schedule-item">
+                          <span class="schedule-label">접수기간</span>
+                          <span class="schedule-value">2025. 8. 1 ~ 2025. 8. 25</span>
+                        </div>
+                        <div class="schedule-item">
+                          <span class="schedule-label">시험일자</span>
+                          <span class="schedule-value">2025. 9. 15 10:00 ~ 11:00</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="exam-panel-actions">
+                      <button class="panel-action-btn secondary">고시장</button>
+                      <button class="panel-action-btn primary">접수</button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Exam Card 3 -->
+                <div class="exam-info-card">
+                  <div class="exam-card-with-certificate">
+                    <div class="exam-certificate">
+                      <div class="certificate-image">
+                        <span>AICE</span>
+                        <span>인증서</span>
+                      </div>
+                    </div>
+
+                    <div class="exam-details-section">
+                      <h3 class="exam-location">대구 중구 시험장 / PC 제공</h3>
+
+                      <div class="exam-schedule">
+                        <div class="schedule-item">
+                          <span class="schedule-label">접수기간</span>
+                          <span class="schedule-value">2025. 8. 10 ~ 2025. 9. 5</span>
+                        </div>
+                        <div class="schedule-item">
+                          <span class="schedule-label">시험일자</span>
+                          <span class="schedule-value">2025. 9. 20 13:00 ~ 14:00</span>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="exam-panel-actions">
+                      <button class="panel-action-btn secondary">고시장</button>
+                      <button class="panel-action-btn primary">접수</button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick Exam Application with Side Panel -->
+      <section class="quick-exam-section">
+        <div class="container">
+          <div class="quick-exam-header">
+            <h2 class="section-title">빠른 시험 신청</h2>
+          </div>
+
+          <div class="exam-cards-container">
+            <div class="exam-cards">
+              <div class="exam-card">
+                <div class="exam-status">
+                  <span class="deadline">마감 D-29</span>
+                  <span class="status-badge">접수</span>
+                </div>
+                <div class="exam-info">
+                  <div class="exam-date">
+                    <span class="label">시험일</span>
+                    <span class="date">2025. 8. 23(토)</span>
+                  </div>
+                  <div class="exam-time">
+                    <span class="label">시험시간</span>
+                    <span class="time">14:00~15:00</span>
+                  </div>
+                  <div class="exam-deadline">
+                    <span class="label">접수마감</span>
+                    <span class="deadline-date">~ 2025. 8. 16(토) 23:59</span>
+                  </div>
+                </div>
+                <div class="exam-actions">
+                  <button class="location-btn">고시장</button>
+                  <button class="apply-btn">접수</button>
+                </div>
+                <div class="exam-badge">BASIC</div>
+              </div>
+
+              <div class="exam-card">
+                <div class="exam-status">
+                  <span class="deadline">마감 D-28</span>
+                  <span class="status-badge">접수</span>
+                </div>
+                <div class="exam-info">
+                  <div class="exam-date">
+                    <span class="label">시험일</span>
+                    <span class="date">2025. 8. 22(금)</span>
+                  </div>
+                  <div class="exam-time">
+                    <span class="label">시험시간</span>
+                    <span class="time">10:00~11:00</span>
+                  </div>
+                  <div class="exam-deadline">
+                    <span class="label">접수마감</span>
+                    <span class="deadline-date">~ 2025. 8. 15(금) 23:59</span>
+                  </div>
+                </div>
+                <div class="exam-actions">
+                  <button class="location-btn">고시장</button>
+                  <button class="apply-btn">접수</button>
+                </div>
+                <div class="exam-badge">BASIC</div>
+              </div>
+
+              <div class="exam-card">
+                <div class="exam-status">
+                  <span class="deadline">마감 D-28</span>
+                  <span class="status-badge">접수</span>
+                </div>
+                <div class="exam-info">
+                  <div class="exam-date">
+                    <span class="label">시험일</span>
+                    <span class="date">2025. 8. 24(일)</span>
+                  </div>
+                  <div class="exam-time">
+                    <span class="label">시험시간</span>
+                    <span class="time">16:00~17:00</span>
+                  </div>
+                  <div class="exam-deadline">
+                    <span class="label">접수마감</span>
+                    <span class="deadline-date">~ 2025. 8. 15(금) 23:59</span>
+                  </div>
+                </div>
+                <div class="exam-actions">
+                  <button class="location-btn">고시장</button>
+                  <button class="apply-btn">접수</button>
+                </div>
+                <div class="exam-badge">BASIC</div>
+              </div>
+
+              <div class="exam-card">
+                <div class="exam-status">
+                  <span class="deadline">마감 D-27</span>
+                  <span class="status-badge">접수</span>
+                </div>
+                <div class="exam-info">
+                  <div class="exam-date">
+                    <span class="label">시험일</span>
+                    <span class="date">2025. 8. 25(월)</span>
+                  </div>
+                  <div class="exam-time">
+                    <span class="label">시험시간</span>
+                    <span class="time">09:00~10:00</span>
+                  </div>
+                  <div class="exam-deadline">
+                    <span class="label">접수마감</span>
+                    <span class="deadline-date">~ 2025. 8. 18(월) 23:59</span>
+                  </div>
+                </div>
+                <div class="exam-actions">
+                  <button class="location-btn">고시장</button>
+                  <button class="apply-btn">접수</button>
+                </div>
+                <div class="exam-badge">BASIC</div>
+              </div>
+
+              <div class="exam-card">
+                <div class="exam-status">
+                  <span class="deadline">마감 D-26</span>
+                  <span class="status-badge">접수</span>
+                </div>
+                <div class="exam-info">
+                  <div class="exam-date">
+                    <span class="label">시험일</span>
+                    <span class="date">2025. 8. 26(화)</span>
+                  </div>
+                  <div class="exam-time">
+                    <span class="label">시험시간</span>
+                    <span class="time">13:00~14:00</span>
+                  </div>
+                  <div class="exam-deadline">
+                    <span class="label">접수마감</span>
+                    <span class="deadline-date">~ 2025. 8. 19(화) 23:59</span>
+                  </div>
+                </div>
+                <div class="exam-actions">
+                  <button class="location-btn">고시장</button>
+                  <button class="apply-btn">접수</button>
+                </div>
+                <div class="exam-badge">BASIC</div>
+              </div>
+
+              <div class="exam-card">
+                <div class="exam-status">
+                  <span class="deadline">마감 D-25</span>
+                  <span class="status-badge">접수</span>
+                </div>
+                <div class="exam-info">
+                  <div class="exam-date">
+                    <span class="label">시험일</span>
+                    <span class="date">2025. 8. 27(수)</span>
+                  </div>
+                  <div class="exam-time">
+                    <span class="label">시험시간</span>
+                    <span class="time">15:00~16:00</span>
+                  </div>
+                  <div class="exam-deadline">
+                    <span class="label">접수마감</span>
+                    <span class="deadline-date">~ 2025. 8. 20(수) 23:59</span>
+                  </div>
+                </div>
+                <div class="exam-actions">
+                  <button class="location-btn">고시장</button>
+                  <button class="apply-btn">접수</button>
+                </div>
+                <div class="exam-badge">BASIC</div>
+              </div>
+
+              <div class="exam-card">
+                <div class="exam-status">
+                  <span class="deadline">마감 D-24</span>
+                  <span class="status-badge">접수</span>
+                </div>
+                <div class="exam-info">
+                  <div class="exam-date">
+                    <span class="label">시험일</span>
+                    <span class="date">2025. 8. 28(목)</span>
+                  </div>
+                  <div class="exam-time">
+                    <span class="label">시험시간</span>
+                    <span class="time">11:00~12:00</span>
+                  </div>
+                  <div class="exam-deadline">
+                    <span class="label">접수마감</span>
+                    <span class="deadline-date">~ 2025. 8. 21(목) 23:59</span>
+                  </div>
+                </div>
+                <div class="exam-actions">
+                  <button class="location-btn">고시장</button>
+                  <button class="apply-btn">접수</button>
+                </div>
+                <div class="exam-badge">BASIC</div>
+              </div>
+
+              <div class="exam-card">
+                <div class="exam-status">
+                  <span class="deadline">마감 D-23</span>
+                  <span class="status-badge">접수</span>
+                </div>
+                <div class="exam-info">
+                  <div class="exam-date">
+                    <span class="label">시험일</span>
+                    <span class="date">2025. 8. 29(금)</span>
+                  </div>
+                  <div class="exam-time">
+                    <span class="label">시험시간</span>
+                    <span class="time">17:00~18:00</span>
+                  </div>
+                  <div class="exam-deadline">
+                    <span class="label">접수마감</span>
+                    <span class="deadline-date">~ 2025. 8. 22(금) 23:59</span>
+                  </div>
+                </div>
+                <div class="exam-actions">
+                  <button class="location-btn">고시장</button>
+                  <button class="apply-btn">접수</button>
+                </div>
+                <div class="exam-badge">BASIC</div>
+              </div>
+            </div>
+            
+            <!-- Navigation Dots -->
+            <div class="exam-nav-dots">
+              <span class="nav-dot active" data-slide="0"></span>
+              <span class="nav-dot" data-slide="1"></span>
+              <span class="nav-dot" data-slide="2"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Notice Section -->
+      <section class="notice-section">
+        <div class="container">
+          <div class="notice-grid">
+            <div class="notice-column">
+              <div class="notice-header">
+                <h3>공지사항</h3>
+                <div class="more-link">
+                  <span>더보기</span>
+                  <div class="more-icon">+</div>
+                </div>
+              </div>
+              <div class="notice-list">
+                <div class="notice-item">
+                  <div class="notice-content">
+                    <span class="notice-title">[안내] AICE Basic 7월 특별시험 시행 안내</span>
+                    <span class="notice-badge">N</span>
+                  </div>
+                  <span class="notice-date">2025. 07. 14</span>
+                </div>
+                <div class="notice-item">
+                  <div class="notice-content">
+                    <span class="notice-title">[안내] AICE Basic(분류/회귀) - 샘플문항</span>
+                  </div>
+                  <span class="notice-date">2025. 06. 28</span>
+                </div>
+                <div class="notice-item">
+                  <div class="notice-content">
+                    <span class="notice-title">[안내] 2025년 AICE 시험 오리엔테이션</span>
+                  </div>
+                  <span class="notice-date">2025. 06. 20</span>
+                </div>
+                <div class="notice-item">
+                  <div class="notice-content">
+                    <span class="notice-title">[이벤트 공지] 2025년 제3회 AICE 정기시험 친구 추천하고 아이패드 받자 !</span>
+                  </div>
+                  <span class="notice-date">2025. 06. 10</span>
+                </div>
+                <div class="notice-item">
+                  <div class="notice-content">
+                    <span class="notice-title">[안내] AICE Basic 7월 특별시험 시행 안내</span>
+                  </div>
+                  <span class="notice-date">2025. 06. 04</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="my-classroom">
+              <div class="my-classroom-header">
+                <h3>나의강의실</h3>
+                <div class="more-link">
+                  <span>더보기</span>
+                  <div class="more-icon">+</div>
+                </div>
+              </div>
+              <div class="classroom-content">
+                <div class="classroom-image">
+                  <img src="https://via.placeholder.com/555x290/0e1d21/ffffff?text=My+Classroom" alt="My Classroom" />
+                  <div class="classroom-overlay">
+                    <h4>AI를 알아야 하는 이유</h4>
+                    <p>AICE Junior<br />Why AI?</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Inquiry Section -->
+      <section class="inquiry-section">
+        <div class="container">
+          <div class="inquiry-grid">
+            <div class="inquiry-card">
+              <img src="https://via.placeholder.com/570x130/cccccc/ffffff?text=Group+Inquiry" alt="Group Inquiry" />
+              <h3>단체도입문의</h3>
+            </div>
+            <div class="inquiry-card">
+              <img src="https://via.placeholder.com/570x130/cccccc/ffffff?text=Certificate+Verification" alt="Certificate Verification" />
+              <h3>자격증 진위 여부 확인</h3>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Help Section -->
+      <section class="help-section">
+        <div class="container">
+          <div class="help-header">
+            <h2>도움이 필요하세요?</h2>
+            <p>문의하시면 친절히 안내해 드립니다.</p>
+          </div>
+          <div class="help-grid">
+            <div class="help-card">
+              <div class="help-icon chat-icon"></div>
+              <span class="help-title">1:1 문의</span>
+              <div class="help-arrow">↘</div>
+            </div>
+            <div class="help-card">
+              <div class="help-icon faq-icon"></div>
+              <span class="help-title">FAQ</span>
+              <div class="help-arrow">↘</div>
+            </div>
+            <div class="help-card">
+              <div class="help-icon email-icon"></div>
+              <span class="help-title">e-mail 문의</span>
+              <div class="help-arrow">↘</div>
+            </div>
+            <div class="help-card">
+              <div class="help-icon appeal-icon"></div>
+              <span class="help-title">이의 신청</span>
+              <div class="help-arrow">↘</div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-content">
+          <div class="footer-links">
+            <a href="#" class="footer-link active">AICE 이용약관</a>
+            <a href="#" class="footer-link">개인정보 처리방침</a>
+            <a href="#" class="footer-link">오픈소스라이선스</a>
+          </div>
+          <div class="footer-info">
+            <div class="company-info">
+              <span class="company-name">(주)케이티</span>
+              <div class="company-details">
+                <span>대표이사 김영섭</span>
+                <span>경기도 성남시 분당구 불정로 90 (정자동)</span>
+                <span>통신판매업신고 2002-경기성남-0048</span>
+                <span>사업자등록번호 102-81-42945</span>
+              </div>
+            </div>
+            <div class="contact-info">
+              <span>고객센터 1588-6301</span>
+              <span>평일 09:00~17:30</span>
+              <span>help@aice.study</span>
+            </div>
+            <div class="copyright">Copyright© kT corp. All right reserved</div>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="#" class="social-link kakao">카카오톡</a>
+          <a href="#" class="social-link linkedin">LinkedIn</a>
+          <a href="#" class="social-link instagram">Instagram</a>
+          <a href="#" class="social-link youtube">YouTube</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-actions">
+      <button class="floating-btn exam-apply">
+        <span>시험접수</span>
+      </button>
+      <button class="floating-btn chatbot">
+        <span>챗봇</span>
+      </button>
+      <button class="floating-btn faq">
+        <span>FAQ</span>
+      </button>
+      <button class="floating-btn download">
+        <span>다운로드</span>
+      </button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
